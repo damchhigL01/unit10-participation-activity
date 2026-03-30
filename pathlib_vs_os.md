@@ -1,0 +1,5 @@
+Comparison between the path library and the old OS.open method for reading files.
+In Python, we can read files using the old os.open method or the newer path library. Both can open and read files, but path library is much easier and safer to use.
+With os.open, we have to write file paths as strings. This can cause problems if the code runs on different computers because Windows and Mac/Linux use different symbols for paths, like \ and /. We also have to join paths manually and handle a lot of errors ourselves, which can make the code longer and harder to read.
+But with path library, it is simpler. It treats paths like objects instead of just strings, so we can do things like check if a file exists or read a file directly with easy commands. It automatically works with different operating systems, so the code is less likely to break if we move it from one computer to another. It also helps with handling errors in a cleaner way.
+Overall, path library is preferred because it makes code shorter, easier to understand, and safer to run on any computer. It avoids many problems that happen when we use the old os.open method.
